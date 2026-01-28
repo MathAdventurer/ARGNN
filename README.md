@@ -11,7 +11,7 @@ If you find this repository useful or use it in your research, please cite our [
 ```
 @article{wang2025adaptive,
   title={Adaptive riemannian graph neural networks},
-  author={Wang, Xudong and Li, Tongxin and Ding, Chris and Fan, Jicong},
+  author={Wang, Xudong and Ding, Chris and Li, Tongxin and Fan, Jicong},
   journal={arXiv preprint arXiv:2508.02600},
   year={2025}
 }
