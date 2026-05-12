@@ -9,11 +9,14 @@ This repository provides the implementation of the AAAI 2026 paper "*Adaptive Ri
 
 If you find this repository useful or use it in your research, please cite our [paper](https://arxiv.org/abs/2508.02600):
 ```
-@article{wang2025adaptive,
+@inproceedings{wang2026adaptive,
   title={Adaptive riemannian graph neural networks},
   author={Wang, Xudong and Ding, Chris and Li, Tongxin and Fan, Jicong},
-  journal={arXiv preprint arXiv:2508.02600},
-  year={2025}
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume={40},
+  number={31},
+  pages={26606--26614},
+  year={2026}
 }
 ```
 
