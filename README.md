@@ -7,7 +7,7 @@
 
 This repository provides the implementation of the AAAI 2026 paper "*Adaptive Riemannian Graph Neural Networks*".
 
-If you find this repository useful or use it in your research, please cite our [paper](https://arxiv.org/abs/2508.02600):
+If you find this repository useful or use it in your research, please cite our [paper](https://ojs.aaai.org/index.php/AAAI/article/view/39869):
 ```
 @inproceedings{wang2026adaptive,
   title={Adaptive riemannian graph neural networks},
